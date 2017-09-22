@@ -37,4 +37,19 @@ _On successful completion of this module the learner will be able to:_
 Sample text here...
 ```
  
+
+>THE BUSINESS PROCESS MANAGEMENT LIFECYCLE THROUGH KiSSFLOW  
+1 DESIGN  
+Identify which business processes you want to automate. Get buy-in and input from stakeholders before modelling the business process  
+2 MODEL  
+Structure your own automated business process through a drag & drop, easy-to-use interface. Empower business users to use business process software with little to no dependence on IT.  
+3 EXECUTE  
+Set rules and conditions in the process at different stages. Assign the right users for the right tasks to seamlessly execute the business process.  
+4 MONITOR  
+Use business process management tools to view the status of every item and quickly identify bottlenecks. Instantly make changes to create a fluid experience.
+5 OPTIMIZE
+Keep your business process automated with reports to track your efficiency. Any authorized user can make quick changes to the process without breaking it.
+
+---
+
  
